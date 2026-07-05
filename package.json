@@ -1,0 +1,28 @@
+{
+  "name": "video-generator",
+  "version": "0.1.0",
+  "description": "Generate MP4 videos from a JSON spec: text slides, background colors or images, fades, and optional audio. Ships with a bundled ffmpeg, no system install needed.",
+  "type": "module",
+  "bin": {
+    "videogen": "bin/videogen.js"
+  },
+  "main": "src/generate.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/videogen.js examples/demo.json -o demo.mp4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "video",
+    "generator",
+    "ffmpeg",
+    "slideshow",
+    "mp4"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0"
+  }
+}

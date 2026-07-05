@@ -1,0 +1,4 @@
+node_modules/
+*.mp4
+!examples/**/*.mp4
+.DS_Store

@@ -1,0 +1,34 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "defaults": {
+    "duration": 4,
+    "fade": 0.5,
+    "background": "#111827",
+    "textColor": "white",
+    "subtitleColor": "#9ca3af"
+  },
+  "slides": [
+    {
+      "text": "Video Generator",
+      "subtitle": "Turn a JSON spec into an MP4"
+    },
+    {
+      "text": "Text slides",
+      "subtitle": "Colors, fonts, fades — no editor needed",
+      "background": "#1d4ed8"
+    },
+    {
+      "text": "Bring your own images",
+      "subtitle": "Use an image path as the background",
+      "background": "#047857"
+    },
+    {
+      "text": "videogen demo.json",
+      "subtitle": "That's it.",
+      "background": "#7c2d12",
+      "duration": 3
+    }
+  ]
+}
